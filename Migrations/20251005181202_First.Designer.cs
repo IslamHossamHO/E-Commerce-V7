@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace E_Commerce.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250929180144_First")]
+    [Migration("20251005181202_First")]
     partial class First
     {
         /// <inheritdoc />
@@ -293,6 +293,12 @@ namespace E_Commerce.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<double>("Price")
+                        .HasColumnType("float");
+
+                    b.Property<int>("Quantity")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
                     b.HasIndex("CategoryID");
@@ -305,35 +311,45 @@ namespace E_Commerce.Migrations
                             Id = 1,
                             CategoryID = 1,
                             Description = "Gaming Laptop",
-                            Name = "Laptop"
+                            Name = "Laptop",
+                            Price = 250.0,
+                            Quantity = 5
                         },
                         new
                         {
                             Id = 2,
                             CategoryID = 1,
                             Description = "Latest Model",
-                            Name = "Smartphone"
+                            Name = "Smartphone",
+                            Price = 250.0,
+                            Quantity = 2
                         },
                         new
                         {
                             Id = 3,
                             CategoryID = 2,
                             Description = "Cotton Shirt",
-                            Name = "T-Shirt"
+                            Name = "T-Shirt",
+                            Price = 250.0,
+                            Quantity = 100
                         },
                         new
                         {
                             Id = 4,
                             CategoryID = 3,
                             Description = "800W Microwave",
-                            Name = "Microwave"
+                            Name = "Microwave",
+                            Price = 1000.0,
+                            Quantity = 3
                         },
                         new
                         {
                             Id = 5,
                             CategoryID = 5,
                             Description = "Official size football",
-                            Name = "Football"
+                            Name = "Football",
+                            Price = 100.0,
+                            Quantity = 0
                         });
                 });
 

@@ -1,29 +1,33 @@
-﻿namespace E_Commerce.DTOs
+﻿using E_Commerce.Models;
+
+namespace E_Commerce.DTOs
 {
     public class GetCustomerDTO
     {
-        public string Name { get; set; }
-        public string Email { get; set; }
-        public string Phone { get; set; }
+        public required string Name { get; set; }
+        public required string Email { get; set; }
+        public required string Phone { get; set; }
+
     }
 
     public class Create_UpdateCustomerDTO
     {
-        public string Name { get; set; }
-        public string Email { get; set; }
-        public string Phone { get; set; }
+        public required string Name { get; set; }
+        public required string Email { get; set; }
+        public required string Phone { get; set; }
+        public required string Password { get; set; }
+        public required string ConfirmPassword { get; set; }
 
-        public string Password { get; set; }
-
-        public string ConfirmPassword { get; set; }
     }
 
-    public class GetCustomerWithOrderDTO
+    public class GetCustomerwithOrdersDTO
     {
-        public string Name { get; set; }
-        public string Email { get; set; }
-        public string Phone { get; set; }
+        public required string Name { get; set; }
+        public required string Email { get; set; }
+        public required string Phone { get; set; }
 
-        public IList<GetOrderDTO> Orders { get; set; }
+        public IList<GetOrdersDTO>? Orders { get; set; }
+
+
     }
 }

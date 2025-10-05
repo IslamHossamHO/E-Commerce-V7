@@ -1,18 +1,17 @@
-﻿namespace E_Commerce.DTOs
+﻿using E_Commerce.Models;
+
+namespace E_Commerce.DTOs
 {
-    public class GetOrderDTO
+    public class GetOrdersDTO
     {
-        public int OrderID { get; set; }
         public DateTime Date { get; set; }
         public double TotalPrice { get; set; }
+        public int CustomerID { get; set; }
     }
 
-    public class GetOrderWithProductsDTO
+    public class GetOrdersWithProductsDTO : GetOrdersDTO
     {
-        public int OrderID { get; set; }
-        public DateTime Date { get; set; }
-        public double TotalPrice { get; set; }
         public IList<GetProductDTO> Products { get; set; }
-    }
 
+    }
 }

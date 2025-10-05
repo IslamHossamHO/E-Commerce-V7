@@ -61,11 +61,11 @@ namespace E_Commerce.Data
             );
 
             modelBuilder.Entity<Product>().HasData(
-                new Product { Id = 1, Name = "Laptop", Description = "Gaming Laptop", CategoryID = 1 },
-                new Product { Id = 2, Name = "Smartphone", Description = "Latest Model", CategoryID = 1 },
-                new Product { Id = 3, Name = "T-Shirt", Description = "Cotton Shirt", CategoryID = 2 },
-                new Product { Id = 4, Name = "Microwave", Description = "800W Microwave", CategoryID = 3 },
-                new Product { Id = 5, Name = "Football", Description = "Official size football", CategoryID = 5 }
+                new Product { Id = 1, Name = "Laptop", Description = "Gaming Laptop", CategoryID = 1 , Price = 250.0 , Quantity = 5},
+                new Product {Id = 2, Name = "Smartphone", Description = "Latest Model", CategoryID = 1, Price = 250.0, Quantity = 2 },
+                new Product {Id = 3, Name = "T-Shirt", Description = "Cotton Shirt", CategoryID = 2, Price = 250.0, Quantity = 100 },
+                new Product {Id = 4, Name = "Microwave", Description = "800W Microwave", CategoryID = 3, Price = 1000.0, Quantity = 3 },
+                new Product {Id = 5, Name = "Football", Description = "Official size football", CategoryID = 5, Price = 100.0, Quantity = 0 }
             );
 
             modelBuilder.Entity<Order>().HasData(

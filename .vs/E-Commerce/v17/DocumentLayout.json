@@ -7,44 +7,12 @@
       "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\dtos\\customerprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:dtos\\customerprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\controllers\\customerprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:controllers\\customerprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|f:\\school\\tasks\\e-commerce\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{212A24B1-1EA8-4DB3-93EA-ACE93E8D7772}|E-Commerce.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,99 +34,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Product.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "Models\\Product.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Models\\Product.cs",
-              "RelativeToolTip": "Models\\Product.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAAcAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:11:00.775Z"
+              "WhenOpened": "2025-10-05T19:32:28.047Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Order.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "Models\\Order.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Models\\Order.cs",
-              "RelativeToolTip": "Models\\Order.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:10:58.383Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "CustomerDTO.cs",
               "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CustomerDTO.cs",
               "RelativeDocumentMoniker": "DTOs\\CustomerDTO.cs",
               "ToolTip": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CustomerDTO.cs",
               "RelativeToolTip": "DTOs\\CustomerDTO.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA1wBIAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:08:25.957Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrderDTO.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\DTOs\\OrderDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\OrderDTO.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\DTOs\\OrderDTO.cs",
-              "RelativeToolTip": "DTOs\\OrderDTO.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:06:25.335Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAswF0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:05:28.958Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "Controllers\\ProductController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAlwDMAAABSAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:04:48.832Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CustomerProfileDTO.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CustomerProfileDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CustomerProfileDTO.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CustomerProfileDTO.cs",
-              "RelativeToolTip": "DTOs\\CustomerProfileDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:03:50.689Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductDTO.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\DTOs\\ProductDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\ProductDTO.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\DTOs\\ProductDTO.cs",
-              "RelativeToolTip": "DTOs\\ProductDTO.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAowA8AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:03:32.247Z"
+              "WhenOpened": "2025-10-05T19:32:21.626Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -168,34 +66,10 @@
               "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
               "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Controllers\\CustomerController.cs",
               "RelativeToolTip": "Controllers\\CustomerController.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAiwFQAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:04:21.46Z",
+              "WhenOpened": "2025-10-05T19:25:35.874Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CustomerProfileController.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\Controllers\\CustomerProfileController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CustomerProfileController.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\Controllers\\CustomerProfileController.cs",
-              "RelativeToolTip": "Controllers\\CustomerProfileController.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAswE8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:05:09.513Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CategoryDTO.cs",
-              "DocumentMoniker": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CategoryDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CategoryDTO.cs",
-              "ToolTip": "F:\\School\\Tasks\\E-Commerce\\DTOs\\CategoryDTO.cs",
-              "RelativeToolTip": "DTOs\\CategoryDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T18:04:08.106Z"
             }
           ]
         }

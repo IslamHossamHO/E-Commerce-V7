@@ -164,3 +164,4 @@ F:\School\Tasks\E-Commerce\obj\Debug\net9.0\ref\E-Commerce.dll
 F:\School\Tasks\E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 F:\School\Tasks\E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 F:\School\Tasks\E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\School\Tasks\E-Commerce\obj\Debug\net9.0\E-Commerce.sourcelink.json

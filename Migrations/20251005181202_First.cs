@@ -52,6 +52,8 @@ namespace E_Commerce.Migrations
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Name = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Description = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    Price = table.Column<double>(type: "float", nullable: false),
+                    Quantity = table.Column<int>(type: "int", nullable: false),
                     CategoryID = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
@@ -180,14 +182,14 @@ namespace E_Commerce.Migrations
 
             migrationBuilder.InsertData(
                 table: "Products",
-                columns: new[] { "Id", "CategoryID", "Description", "Name" },
+                columns: new[] { "Id", "CategoryID", "Description", "Name", "Price", "Quantity" },
                 values: new object[,]
                 {
-                    { 1, 1, "Gaming Laptop", "Laptop" },
-                    { 2, 1, "Latest Model", "Smartphone" },
-                    { 3, 2, "Cotton Shirt", "T-Shirt" },
-                    { 4, 3, "800W Microwave", "Microwave" },
-                    { 5, 5, "Official size football", "Football" }
+                    { 1, 1, "Gaming Laptop", "Laptop", 250.0, 5 },
+                    { 2, 1, "Latest Model", "Smartphone", 250.0, 2 },
+                    { 3, 2, "Cotton Shirt", "T-Shirt", 250.0, 100 },
+                    { 4, 3, "800W Microwave", "Microwave", 1000.0, 3 },
+                    { 5, 5, "Official size football", "Football", 100.0, 0 }
                 });
 
             migrationBuilder.CreateIndex(
