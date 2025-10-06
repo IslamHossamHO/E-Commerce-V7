@@ -1,6 +1,5 @@
 using E_Commerce.Data;
-using E_Commerce.Repositories.Implementation;
-using E_Commerce.Repositories.Interface;
+using E_Commerce.Repositories.Generic;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -18,7 +17,7 @@ builder.Services.AddDbContext<AppDbContext>(op =>
 
 // Dependency Injections
 
-builder.Services.AddScoped<ICustomerRepo , CustomerRepo>();
+builder.Services.AddScoped(typeof(IGenericRepo<>), typeof(GenericRepo<>));
 
 var app = builder.Build();
 

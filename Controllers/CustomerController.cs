@@ -1,6 +1,6 @@
 ﻿using E_Commerce.DTOs;
 using E_Commerce.Models;
-using E_Commerce.Repositories.Interface;
+using E_Commerce.Repositories.Generic;
 using Microsoft.AspNetCore.Mvc;
 
 namespace E_Commerce.Controllers
@@ -9,9 +9,9 @@ namespace E_Commerce.Controllers
     [ApiController]
     public class CustomerController : ControllerBase
     {
-        private readonly ICustomerRepo _customerRepo;
+        private readonly IGenericRepo<Customer> _customerRepo;
 
-        public CustomerController(ICustomerRepo customerRepo)
+        public CustomerController(IGenericRepo<Customer> customerRepo)
         {
             _customerRepo = customerRepo;
         }
@@ -19,7 +19,7 @@ namespace E_Commerce.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAllCustomers()
         {
-            var customers = await _customerRepo.GetAllCustomers();
+            var customers = await _customerRepo.GetAll();
 
             var output = customers.Select(x => new GetCustomerDTO
             {
@@ -82,8 +82,11 @@ namespace E_Commerce.Controllers
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
-            await _customerRepo.Delete(id);
-            return Ok("Done");
+            var customer = await _customerRepo.GetById(id);
+            if (customer == null) return NotFound();
+
+            await _customerRepo.Delete(customer);
+            return Ok("Done Ya basha");
         }
     }
 }
